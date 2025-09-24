@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+body{
+    background: #0b0e11;
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b0e11;
+    padding: 30px;
+    border-bottom: 1px solid #12143a;
+}
+.con{
+    font-size: 20px;
+    font-weight: bold;
+    color: #f3ba2f;
+}
+nav a{
+    text-decoration: none;
+    color: #ccc;
+    margin: 20px;
+    
+}
+nav a:hover{
+    color: #f3ba2f;
+}
+
+.log .login{
+    background: transparent;
+    color: #ccc;
+    padding: 10px;
+    margin:5px;
+
+
+}
+.log .signup{
+    background: #f3ba2f;
+    padding: 10px;
+
+
+}
+main{
+    display: flex;
+    justify-content:center;
+    padding: 40px;
+    background-image: url('93c0aba8b2526cec4725f7e998731a4f.jpg');
+    
+}
+.right h1{
+    padding: 10px;
+    margin: 10px;
+    color: #f3b20a;
+}
+.mail{
+    display: flex;
+    justify-content: center;
+    
+}
+.mail input{
+    flex: 0.5;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 3px;
+    margin: 10px;
+    background: transparent;
+}
+.mail button{
+    padding: 10px;
+    background: #f3b20a;
+    border: none;
+    border-radius: 3px;
+    margin: 10px;
+}
+.news{
+    padding: 20px;
+    margin: 50px;
+    text-align: left;
+    border: transparent;
+    border: 1px solid #0b2036 ;
+    border-radius: 10px;
+
+}
+    
+.news h4{
+    color: #f3b20a;
+    text-align: center;
+    
+}
+.news p{
+    color: #ccc;
+    line-height: 1.5;
+}
+.cur{
+    margin: 60px;
+    padding: 2px;
+    text-align: center;
+}
+
+.coins{
+    display: flex;
+}
+
+table{
+    margin: 50px;
+    width: 35%;
+    border: 1px solid #0b2036 ;
+    border-radius: 10px;
+    margin-top: 2px;
+}
+td {
+      padding:10px;
+      margin: 50px;
+      border-bottom: 1px solid #0b2036;
+
+}
+
+
+td:last-child {
+      color:hsl(0, 86%, 50%);
+    }
+ td:nth-child(2) {
+        color: #1de01a;
+
+    }
+.logo h2{
+        text-align: center;
+        color: #f3ba2f;
+ }
+ .logo p{
+        text-align: center;
+        padding: 20px;
+        color: #d0cec9;
+ }
+ .end{
+    background: #f3ba2f;
+    padding: 10px;
+
+ }
+ .end:hover{
+    background: #ccc;
+    padding: 10px;
+
+ }
+ 
+    footer{
+        background-color: #f3ba2f;
+        padding: 15px;
+        margin-top: 50px;
+        color: #0b0e11;
+        text-align: center;
+    }
+
+
+
+
+
